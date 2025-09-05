@@ -1,0 +1,7 @@
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\FileDropApi.exe
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\appsettings.Development.json
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\appsettings.json
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\FileDropApi.dll
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\FileDropApi.deps.json
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\FileDropApi.runtimeconfig.json
+C:\Users\josed\OneDrive\Documentos\UMG\Octavo Semestre\Desarrollo Web\Laboratorio02\FileDropApi\publish\FileDropApi.pdb
