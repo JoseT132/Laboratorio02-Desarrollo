@@ -1,0 +1,9 @@
+.container { max-width: 900px; margin: 0 auto; display: block; gap: 1rem; }
+h2 { margin-bottom: .5rem; }
+.grid { width: 100%; border-collapse: collapse; margin-top: .75rem; }
+.grid th, .grid td { border: 1px solid #ddd; padding: .5rem; }
+.grid th { background: #f4f4f4; text-align: left; }
+.alert { background: #eef7ff; border: 1px solid #b6ddff; padding: .5rem .75rem; margin: .5rem 0; }
+.total { text-align: right; margin: 1rem 0; font-size: 1.1rem; }
+select, input { width: 100%; padding: .4rem; box-sizing: border-box; }
+button { padding: .45rem .75rem; margin-right: .5rem; cursor: pointer; }

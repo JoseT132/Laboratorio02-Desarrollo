@@ -1,0 +1,66 @@
+<div class="container" *ngIf="!loading(); else loadingTpl">
+  <h2>Nueva Orden</h2>
+
+  <div *ngIf="message()" class="alert">{{ message() }}</div>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <label>Cliente</label>
+    <select formControlName="personId">
+      <option [ngValue]="null">-- Selecciona --</option>
+      <option *ngFor="let p of persons()" [ngValue]="p.id">{{ p.fullName }}</option>
+    </select>
+
+    <h3>Detalles</h3>
+    <table class="grid">
+      <thead>
+        <tr>
+          <th>Ítem</th>
+          <th>Cantidad</th>
+          <th>Precio (Q)</th>
+          <th>Subtotal (Q)</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody formArrayName="details">
+        <tr *ngFor="let row of details.controls; let i = index" [formGroupName]="i">
+          <td>
+            <select formControlName="itemId" (change)="onItemChange(i)">
+              <option [ngValue]="null">-- Selecciona --</option>
+              <option *ngFor="let it of items()" [ngValue]="it.id">
+                {{ it.name }} (Q {{ it.price }}) - Stock: {{ it.stock }}
+              </option>
+            </select>
+          </td>
+
+          <td>
+            <input type="number" min="1" formControlName="quantity" (input)="onQtyChange(i)" />
+          </td>
+
+          <td>
+            <input type="number" formControlName="unitPrice" readonly />
+          </td>
+
+          <td>
+            <input type="number" formControlName="lineTotal" readonly />
+          </td>
+
+          <td>
+            <button type="button" (click)="removeRow(i)" aria-label="Eliminar">🗑️</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button type="button" (click)="addRow()">+ Agregar ítem</button>
+
+    <div class="total">
+      <strong>Total: Q {{ getGrandTotal() | number:'1.2-2' }}</strong>
+    </div>
+
+    <button type="submit" [disabled]="form.invalid || details.length === 0">Crear Orden</button>
+  </form>
+</div>
+
+<ng-template #loadingTpl>
+  <p>Cargando…</p>
+</ng-template>

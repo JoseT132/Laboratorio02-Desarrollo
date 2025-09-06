@@ -1,0 +1,9 @@
+[
+  {
+    "context": ["/persons", "/items", "/orders", "/text"],
+    "target": "http://localhost:5152",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+]

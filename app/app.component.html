@@ -1,0 +1,32 @@
+<!-- NAV superior (usa href temporalmente) -->
+<nav style="padding:.5rem;border-bottom:1px solid #eee;margin-bottom:1rem;display:flex;gap:1rem">
+  <a href="/order/new">Nueva Orden</a>
+</nav>
+
+<main class="main">
+  <div class="content">
+    <!-- IZQUIERDA: demo -->
+    <div class="left-side">
+      <h1>Hello, {{ title }}</h1>
+      <p>La aplicacion se esta ejecutando correctamente. 🎉</p>
+
+      <div style="margin-top:1rem; display:grid; gap:.5rem;">
+        <textarea [(ngModel)]="textToSave" rows="4" placeholder="Escribe algo para guardar..."></textarea>
+        <div style="display:flex; gap:.5rem;">
+          <button (click)="guardar()">Guardar (POST)</button>
+          <button (click)="leer()">Leer (GET)</button>
+        </div>
+
+        <h3 style="margin:0;">Texto leído desde la API:</h3>
+        <pre>{{ textFromApi }}</pre>
+      </div>
+    </div>
+
+    <div class="divider" role="separator" aria-label="Divider" style="width:1px;background:#eee;margin-inline:.5rem;"></div>
+
+    <!-- DERECHA: aquí se renderiza el router -->
+    <div class="right-side" style="flex:1; min-width:360px;">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</main>
